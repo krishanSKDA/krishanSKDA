@@ -110,9 +110,9 @@
 ## 🛸 Contribution Drone Scan
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/drone-scan-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/drone-scan.svg" />
-  <img alt="Drone scanning my GitHub contribution graph" src="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/drone-scan.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/drone-scan-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/drone-scan.svg?v=2" />
+  <img alt="Drone scanning my GitHub contribution graph" src="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/drone-scan.svg?v=2" />
 </picture>
 
 ---
