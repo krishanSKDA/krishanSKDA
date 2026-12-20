@@ -122,13 +122,5 @@
 ---
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/quote-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/quote.svg" />
-    <img alt="Quote of the day" src="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/quote.svg" />
-  </picture>
-  <br><br>
   <b>Thanks for visiting! Let's build something amazing together! 🚀</b>
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:3ef0e6&height=120&section=footer&animation=fadeIn" alt="Wave footer" width="100%" />
