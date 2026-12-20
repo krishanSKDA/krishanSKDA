@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 787 94" width="787" height="94" role="img" aria-labelledby="ttl">
-  <title id="ttl">Quote of the day: Debugging is twice as hard as writing the code in the first place. (Brian Kernighan)</title>
-  <defs><clipPath id="c0"><rect class="w0" x="86.5" y="35" width="614" height="24"/></clipPath></defs>
-  <style>text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}@keyframes type{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes on{to{opacity:1}}@keyframes off{to{opacity:0}}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.w0{transform-box:fill-box;transform-origin:0 50%;transform:scaleX(0);animation:type 2.38s steps(68,end) 0.6s forwards}.k0{opacity:0;animation:on .01s 0.6s forwards,blink 1s 2.98s infinite}@keyframes m0{from{transform:translateX(0)}to{transform:translateX(612px)}}.m0{animation:m0 2.38s steps(68,end) 0.6s forwards}.au{opacity:0;animation:on .6s 3.28s forwards}@media (prefers-reduced-motion:reduce){*{animation:none!important}[class^="w"]{transform:none}.au{opacity:1}.cur{display:none}}</style>
-  <text x="393.5" y="16" font-size="10" fill="#57606a" text-anchor="middle" letter-spacing="2">// QUOTE OF THE DAY · 2026-12-20</text>
-  <text x="87.5" y="50" font-size="15" fill="#24292f" textLength="612" lengthAdjust="spacing" clip-path="url(#c0)">“Debugging is twice as hard as writing the code in the first place.”</text>
-  <g class="k0 cur"><rect class="m0" x="88.5" y="38" width="2" height="15" fill="#0b8fa3"/></g>
-  <text class="au" x="393.5" y="80" font-size="12" fill="#0b8fa3" text-anchor="middle">— Brian Kernighan</text>
-</svg>
