@@ -7,6 +7,10 @@
 # Hi there! I'm Krishan Danushka 👋🏼
 ### AI/ML Engineer & Full-Stack Developer
 
+<a href="https://github.com/krishanSKDA">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1A9FB0&vCenter=true&width=520&lines=AI+Engineer+%7C+LLM+Systems+%26+RAG;Edge+AI+on+NVIDIA+Jetson+%26+Raspberry+Pi;Computer+Vision+with+YOLOv8;Agentic+AI+%26+MLOps+Pipelines;FastAPI+%C2%B7+React+%C2%B7+Docker+%C2%B7+Kubernetes" alt="Typing SVG" />
+</a>
+
 ## 🚀 About Me
 
 - 🤖 **AI/ML Engineer** with 3+ years of experience building LLM-powered apps, RAG pipelines, and agentic AI systems
@@ -118,7 +122,13 @@
 ---
 
 <div align="center">
-  <i>💡 "The best time to plant a tree was 20 years ago. The second best time is now." - Chinese Proverb</i>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/quote-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/quote.svg" />
+    <img alt="Quote of the day" src="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/quote.svg" />
+  </picture>
   <br><br>
   <b>Thanks for visiting! Let's build something amazing together! 🚀</b>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:3ef0e6&height=120&section=footer&animation=fadeIn" alt="Wave footer" width="100%" />
