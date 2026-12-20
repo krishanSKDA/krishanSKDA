@@ -5,18 +5,26 @@
 <img src="banner_github.png" alt="GitHub Banner" width="100%" />
 
 # Hi there! I'm Krishan Danushka 👋🏼
-### AI/ML Engineer & Full-Stack Developer |
-
-<img align="right" src="developer.png" alt="Developer illustration" width="350" />
+### AI/ML Engineer & Full-Stack Developer
 
 ## 🚀 About Me
 
-- 🤖 **AI/ML Engineer** building LLM-powered apps, RAG pipelines, and agentic AI systems
+- 🤖 **AI/ML Engineer** with 3+ years of experience building LLM-powered apps, RAG pipelines, and agentic AI systems
 - 🦾 **Edge AI Specialist** - deploying models on Raspberry Pi, NVIDIA Jetson Orin Nano & DGX Spark
 - 🎓 **BEng (Hons) Software Engineering** graduate from Staffordshire University, England
+- 📄 **Published** an IEEE research paper on real-time edge AI elephant detection (HECGuard)
 - 🧠 **Core focus:** Agentic AI, computer vision, MLOps pipelines, and intelligent full-stack platforms
 - 🛸 **Side interests:** FPV drones, photography, and stock trading on the Colombo Stock Exchange
 - 🎵 **Fun fact:** Love rap music and classic hits
+
+## 💼 Experience
+
+| Role | Company | Period |
+|---|---|---|
+| **AI Engineer** | Darkod Tech | Jul 2026 – Nov 2026 |
+| **Software Engineer** (promoted from Associate SE) | AbsolX Core AI | May 2025 – Apr 2026 |
+| **Software Engineering Intern** | Qcetl | Dec 2024 – May 2025 |
+| **Full-Stack Engineer** | 4GbxSolutions | Jan 2024 – Dec 2024 |
 
 ## 🛠️ Tech Arsenal
 
@@ -34,6 +42,8 @@
 ![MLflow](https://img.shields.io/badge/MLflow-%230194E2.svg?style=for-the-badge&logo=mlflow&logoColor=white)
 
 ### **Backend & APIs**
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-%2300A86B.svg?style=for-the-badge&logo=fastapi&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
@@ -43,6 +53,7 @@
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 
@@ -77,6 +88,8 @@
 
 | Project | Stack | Highlight |
 |---|---|---|
+| 👗 **Multi-Tenant Virtual Try-On SaaS** | React, FastAPI, PostgreSQL, Redis Streams, FASHN.ai, Cloudflare R2 | Production VTON platform with kiosk, staff & Super Admin panels |
+| 💬 **Multilingual WhatsApp AI Assistant** | Python, FastAPI, WhatsApp Cloud API, OpenAI | Salon booking bot that replies in Sinhala, Singlish or English |
 | 🛸 **Autonomous UAV Flight System** | MAVLink, PX4, ROS2, NVIDIA Jetson | Real-time telemetry & autonomous waypoint navigation |
 | 🤖 **Buddy AI Agent** | FastAPI, Flutter, React, WebSocket, Firebase | Production conversational AI with real-time STT |
 | 🐘 **HECGuard** | YOLOv8, Raspberry Pi 4, FastAPI, React Native | 93–94% mAP elephant detection  |
@@ -94,12 +107,12 @@
 
 </div>
 
-## ✨ Fun Contribution Snake
+## 🛸 Contribution Drone Scan
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/drone-scan-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/drone-scan.svg" />
+  <img alt="Drone scanning my GitHub contribution graph" src="https://raw.githubusercontent.com/krishanSKDA/krishanSKDA/output/drone-scan.svg" />
 </picture>
 
 ---

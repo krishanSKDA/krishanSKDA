@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($sp = \"C:\\\\Users\\\\danus\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\629990941407\\\\scratchpad\\\\drone\"; node scripts/drone-scan.mjs krishanSKDA $sp --demo; Get-ChildItem $sp | Select Name,Length; $edge = @\\(\"${env:ProgramFiles\\(x86\\)}\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe\",\"$env:ProgramFiles\\\\Microsoft\\\\Edge\\\\Application\\\\msedge.exe\"\\) | Where-Object { Test-Path $_ } | Select-Object -First 1; $edge)",
+      "PowerShell($t = gh auth token 2>$null; if \\($t\\) { $env:GITHUB_TOKEN = $t; node scripts/drone-scan.mjs krishanSKDA \"C:\\\\Users\\\\danus\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\629990941407\\\\scratchpad\\\\drone-real\" } else { \"gh not logged in\" })"
+    ]
+  }
+}
